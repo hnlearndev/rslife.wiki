@@ -55,7 +55,7 @@ rslife/
 MortData::from_soa_url_id(1704)     // SOA XML
 MortData::from_ifo_url_id("AM92")   // IFOA XLS
 MortData::from_xlsx("file.xlsx")    // Excel files
-MortData::from_ods("file.ods")      // Excel files
+MortData::from_ods("file.ods")      // ODS files
 MortData::from_df(dataframe)        // Polars DataFrame
 ```
 
