@@ -20,6 +20,7 @@
 - Smart table recognition (ultimate vs select mortality tables)
 
 ## Module Structure
+
 ```text
 rslife/
 ├── src/
@@ -42,7 +43,7 @@ rslife/
 │   └── ...                     # Other modules as needed
 ├── data/                       # Example mortality tables and input data
 ├── diagrams/                   # Actuarial function diagrams and visualizations
-├── docs/                       # Documentation (including ARCHITECTURE.md)
+├── wiki/                       # Wiki/Documentation for this crate
 ├── tests/                      # Integration and unit tests
 └── examples/                   # Usage examples and demos
 ```
@@ -62,6 +63,7 @@ MortData::from_df(dataframe)        // Polars DataFrame
 MortData is constructed as a seperate layer to maximize its flexibility and capacity to handle multiple data sources.
 
 There are also various other methods to help users to:
+
 - directly access data from SOA XML files (locally or via internet)
 - directly access data from IFOA xls files (locally or via internet)
 - other methods to handle their own custom data
@@ -73,7 +75,7 @@ More details on discussion to different ways to access data can be found at.
 ```rust
 MortTableConfig::builder()
     .data(mort_data)
-    .radix(100_000)                      // Using 100k instead of default 10k                   
+    .radix(100_000)                      // Using 100k instead of default 10k
     .pct(1.2)                           // Using 120% mortality instead of default 100%
     .assumption(AssumptionEnum::CFM)   // Using CFM instead of default UDD
     .build()
@@ -97,7 +99,7 @@ tpx().mt(&config).x(35.0).t(5.0).call()? // Survival
 Rx().mt(&config).i(0.06).x(27).call()? // Commutation
 ```
 
-**Parameter validation**
+Each function call will perform parameter validation:
 
 - `SingleLifeParams`: Validates parameters for life insurance and annuity calculations
 - `SurvivalFunctionParams`: Validates parameters for survival probability calculations
