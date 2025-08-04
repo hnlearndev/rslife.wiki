@@ -1,19 +1,19 @@
 ## Core Design Principles
 
-### 1. Builder Pattern First
+### Builder Pattern First
 
 - All actuarial functions use the builder pattern for parameter specification
 - Only required parameters need to be specified
 - Automatic parameter validation and cross-field validation
 - Type-safe construction prevents runtime errors
 
-### 2. Zero-Cost Abstractions
+### Zero-Cost Abstractions
 
 - Built on Rust's zero-cost abstractions
 - Compile-time optimizations eliminate runtime overhead
 - Memory-efficient operations with smart data reuse
 
-### 3. Universal Data Input
+### Universal Data Input
 
 - Supports multiple data sources: DataFrames, XLSX/ODS, SOA XML, IFOA XLS
 - Automatic format detection (`qx` rates vs `lx` survivor functions)
@@ -49,7 +49,7 @@ rslife/
 
 ## Data Flow Architecture
 
-### 1. Data Loading Layer
+### Data Loading Layer
 
 ```rust
 MortData::from_soa_url_id(1704)     // SOA XML
@@ -68,7 +68,7 @@ There are also various other methods to help users to:
 
 More details on discussion to different ways to access data can be found at.
 
-### 2. Configuration Layer
+### Configuration Layer
 
 ```rust
 MortTableConfig::builder()
@@ -85,7 +85,7 @@ MortTableConfig::builder()
 - Automatic validation of configuration parameters
 - Include methods to retrieve information from mortality table
 
-### 3. Calculation Layer
+### Calculation Layer
 
 ```rust
 Ax().mt(&config).i(0.04).x(35).call()?   // Life insurance
@@ -112,6 +112,7 @@ Rx().mt(&config).i(0.06).x(27).call()? // Commutation
 - **bon**: Builder pattern implementation
 - **garde**: Parameter validation
 - **calamine**: Excel file reading
+- **spreadsheet-ods**: ODS file reading
 - **roxmltree**: XML parsing for SOA data
 - **reqwest**: HTTP requests for SOA and IFOA data
 
