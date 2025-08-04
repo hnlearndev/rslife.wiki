@@ -1,5 +1,3 @@
-# Common mortality and morbidity data tables
-
 | Table name | Source      | Syntax      |
 |-----|---------|---------|
 | AM92  | IFOA | MortData::from_ifoa_url_id("AM92")|
