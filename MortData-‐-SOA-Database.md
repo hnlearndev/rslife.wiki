@@ -77,6 +77,7 @@ let el15_female = MortData::from_soa_xml_string(xml_string);
 ```
 
 ### __from_soa_xml_file_path_str_ method
+
 Instead of using a direct XML string, XML file of the same content can be use and loaded as data source.
 
 ```Rust
