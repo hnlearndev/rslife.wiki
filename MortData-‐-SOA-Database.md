@@ -20,7 +20,7 @@ https://mort.soa.org/Help.aspx)
 
 ## Guide
 
-### __from_soa_xml_string_ method
+### _from_soa_xml_string_ method
 A direct XML string follows format of XTbML can be used.
 
 This is possible but not recommended. The method is still available for certain use case.
@@ -76,7 +76,7 @@ English Life Tables (ELT) Number 15 (1990-92) – Female. Basis: Age Nearest Bir
 let el15_female = MortData::from_soa_xml_string(xml_string);
 ```
 
-### __from_soa_xml_file_path_str_ method
+### _from_soa_xml_file_path_str_ method
 
 Instead of using a direct XML string, XML file of the same content can be use and loaded as data source.
 
@@ -84,7 +84,7 @@ Instead of using a direct XML string, XML file of the same content can be use an
 let el15_female = MortData::from_soa_xml_file_path_str("data/t1704.xml");
 ```
 
-### __from_soa_url_ method
+### _from_soa_url_ method
 
 ![alt text](https://github.com/hnlearndev/rslife/blob/main/wiki/img/soa_url_method_demo.png)
 Right click to obtain the XML url link which has a format of https://mort.soa.org/data/t{id}.xml
@@ -93,7 +93,7 @@ Right click to obtain the XML url link which has a format of https://mort.soa.or
 let el15_female = MortData::from_soa_url("https://mort.soa.org/data/t1704.xml");
 ```
 
-### __from_soa_url_id_ method
+### _from_soa_url_id_ method
 
 Similar to pure url method but only ID is given as an input. More concise and recommended as a regular practise when using the package.
 
