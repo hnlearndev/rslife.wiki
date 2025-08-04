@@ -31,7 +31,7 @@ let am92 = MortData::from_ifoa_url_id("AM92")
 
 This can only be used on public available tables mentioned in [Introduction](#introduction).
 
-![alt text](https://github.com/hnlearndev/rslife/wiki/img/ifoa_id_guide.png)
+![alt text](https://github.com/hnlearndev/rslife/tree/main/wiki/img/ifoa_id_guide.png)
 
 ### __from_ifoa_url_ method
 
@@ -58,7 +58,7 @@ IFOA XLS file has a consistent structure:
   - Duration 0, Duration 1, ..., Duration n+
 - Row 5 is where data starts
 
-![alt text](https://github.com/hnlearndev/rslife/wiki/img/ifoa_xls_structure.png)
+![alt text](https://github.com/hnlearndev/rslife/tree/main/wiki/img/ifoa_xls_structure.png)
 
 ### Tip and trick to use custom data with __from_ifoa_xls_file_path_str_ method
 
