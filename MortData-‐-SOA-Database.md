@@ -86,7 +86,7 @@ let el15_female = MortData::from_soa_xml_file_path_str("data/t1704.xml");
 
 ### __from_soa_url_ method
 
-![alt text](https://github.com/hnlearndev/rslife/tree/main/wiki/img/soa_url_method_demo.png)
+![alt text](https://github.com/hnlearndev/rslife/blob/main/wiki/img/soa_url_method_demo.png)
 Right click to obtain the XML url link which has a format of https://mort.soa.org/data/t{id}.xml
 
 ```Rust
