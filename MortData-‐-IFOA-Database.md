@@ -23,7 +23,7 @@ https://www.actuaries.org.uk/learn-and-develop/continuous-mortality-investigatio
 
 ## Guide
 
-### __from_ifoa_url_id_ method
+### _from_ifoa_url_id_ method
 
 ```Rust
 let am92 = MortData::from_ifoa_url_id("AM92")
@@ -33,7 +33,7 @@ This can only be used on public available tables mentioned in [Introduction](#in
 
 ![alt text](https://github.com/hnlearndev/rslife/blob/main/wiki/img/ifoa_id_guide.png)
 
-### __from_ifoa_url_ method
+### _from_ifoa_url_ method
 
 Right click on Table ID as shown above to obtain a full url link.
 
@@ -43,7 +43,7 @@ This can be used on both subscribed and public available tables.
 let am92 = MortData::from_ifoa_url_id("https://www.actuaries.org.uk/documents/am92-permanent-assurances-males")
 ```
 
-### __from_ifoa_xls_file_path_str_ method
+### _from_ifoa_xls_file_path_str_ method
 
 ```Rust
 let am92 = MortData::from_ifoa_xls_file_path_str("data/AM92.xls")
