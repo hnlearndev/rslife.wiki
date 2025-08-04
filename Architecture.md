@@ -20,31 +20,31 @@
 - Smart table recognition (ultimate vs select mortality tables)
 
 ## Module Structure
-
 ```text
 rslife/
 ├── src/
-│   ├── lib.rs                    # Main library entry point
-│   ├── prelude.rs                # Re-exports for common usage
-│   ├── mt_config.rs              # Mortality table configuration
-│   ├── mt_data.rs                # Mortality data loading and processing
-│   ├── params.rs                 # Parameter validation structs
-│   ├── helpers.rs                # Utility functions
-│   ├── xml.rs                    # SOA XML parsing
-│   ├── int_rate_convert.rs       # Interest rate conversions
-│   ├── annuities_certain.rs      # Certain annuities (no mortality)
-│   ├── single_life/              # Single life actuarial functions
-│   │   ├── annuities.rs          # Life annuity functions
-│   │   ├── benefits.rs           # Life insurance benefit functions
-│   │   ├── commutations.rs       # Commutation functions (Dx, Cx, Mx, Nx, Rx, Sx)
-│   │   ├── survivals.rs          # Survival probability functions
-│   │   └── ...                   # Other actuarial logic
-│   └── ...                       # Additional modules as needed
-├── data/                         # Example mortality tables and input data
-├── diagrams/                     # Actuarial function diagrams and visualizations
-├── docs/                         # Documentation (including ARCHITECTURE.md)
-├── tests/                        # Integration and unit tests
-└── examples/                     # Usage examples and demos
+│   ├── lib.rs                  # Main library entry point
+│   ├── prelude.rs              # Common re-exports for user convenience
+│   ├── mt_config.rs            # Mortality table configuration and logic
+│   ├── mt_data.rs              # Mortality data loading and processing
+│   ├── params.rs               # Parameter validation structs
+│   ├── helpers.rs              # Utility and helper functions
+│   ├── xml.rs                  # SOA XML parsing
+│   ├── int_rate_convert.rs     # Interest rate conversions
+│   ├── annuities_certain.rs    # Certain annuities (no mortality)
+│   ├── single_life.rs          # Single life actuarial calculation
+│   ├── single_life/
+│   │   ├── annuities.rs        # Life annuity functions
+│   │   ├── benefits.rs         # Life insurance benefit functions
+│   │   ├── commutations.rs     # Commutation functions (Cx, Dx, Mx, Nx, Sx, Rx)
+│   │   ├── survivals.rs        # Survival probability and related functions
+│   │   └── ...                 # Additional actuarial logic
+│   └── ...                     # Other modules as needed
+├── data/                       # Example mortality tables and input data
+├── diagrams/                   # Actuarial function diagrams and visualizations
+├── docs/                       # Documentation (including ARCHITECTURE.md)
+├── tests/                      # Integration and unit tests
+└── examples/                   # Usage examples and demos
 ```
 
 ## Data Flow Architecture
