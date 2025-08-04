@@ -3,4 +3,4 @@ Welcome to the RSLife wiki!  We currently have documentation on the following to
 * [[MortData ‐ IFOA Database]]
 * [[MortData ‐ SOA Database]]
 * [[MortData ‐ Custom data]]
-* [[MortData - Common mortality tables]]
+* [[MortData ‐ Common mortality tables]]
