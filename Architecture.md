@@ -113,7 +113,7 @@ Rx().mt(&config).i(0.06).x(27).call()? // Commutation
 - **garde**: Parameter validation
 - **calamine**: Excel file reading
 - **roxmltree**: XML parsing for SOA data
-- **reqwest**: HTTP requests for SOA data
+- **reqwest**: HTTP requests for SOA and IFOA data
 
 ### Development Dependencies
 
