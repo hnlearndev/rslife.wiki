@@ -26,18 +26,16 @@ rslife/
 ├── src/
 │   ├── lib.rs                  # Main library entry point
 │   ├── prelude.rs              # Common re-exports for user convenience
+│   ├── params.rs               # Parameter validation structs
+│   ├── helpers.rs              # Utility and helper functions
+│   ├── int_rate_convert.rs     # Interest rate conversions
+│   ├── annuities_certain.rs    # Certain annuities (no mortality)
 │   ├── mt_config.rs            # Mortality table configuration and logic entry point
 │   ├── mt_config/              # Submodules for mortality table configuration
 │   │   ├── ifoa_xls.rs         # IFOA XLS data loader and logic
 │   │   ├── mt_data.rs          # Mortality data loading and processing (submodule)
 │   │   ├── soa_xml.rs          # SOA XML data loader and logic
 │   │   └── ...                 # Other mt_config submodules
-│   ├── mt_data.rs              # Mortality data loading and processing
-│   ├── params.rs               # Parameter validation structs
-│   ├── helpers.rs              # Utility and helper functions
-│   ├── xml.rs                  # SOA XML parsing
-│   ├── int_rate_convert.rs     # Interest rate conversions
-│   ├── annuities_certain.rs    # Certain annuities (no mortality)
 │   ├── single_life.rs          # Single life actuarial calculation entry point
 │   ├── single_life/            # Submodules for single life actuarial logic
 │   │   ├── annuities.rs        # Life annuity functions
