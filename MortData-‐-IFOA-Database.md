@@ -26,7 +26,7 @@ https://www.actuaries.org.uk/learn-and-develop/continuous-mortality-investigatio
 ### _from_ifoa_url_id_ method
 
 ```Rust
-let am92 = MortData::from_ifoa_url_id("AM92")
+let am92 = MortData::from_ifoa_url_id("AM92")?;
 ```
 
 This can only be used on public available tables mentioned in [Introduction](#introduction).
@@ -40,13 +40,13 @@ Right click on Table ID as shown above to obtain a full url link.
 This can be used on both subscribed and public available tables.
 
 ```Rust
-let am92 = MortData::from_ifoa_url_id("https://www.actuaries.org.uk/documents/am92-permanent-assurances-males")
+let am92 = MortData::from_ifoa_url_id("https://www.actuaries.org.uk/documents/am92-permanent-assurances-males")?;
 ```
 
 ### _from_ifoa_xls_file_path_str_ method
 
 ```Rust
-let am92 = MortData::from_ifoa_xls_file_path_str("data/AM92.xls")
+let am92 = MortData::from_ifoa_xls_file_path_str("data/AM92.xls")?;
 ```
 
 IFOA XLS file has a consistent structure:
@@ -69,5 +69,15 @@ User can replace actual data from IFOA with their custom data and use method to 
 - Be aware of metadata if the procedure needs reference in future.
 
 ```Rust
-let custom_data = MortData::from_ifoa_xls_file_path_str("data/custom.xls")
+let custom_data = MortData::from_ifoa_xls_file_path_str("data/custom.xls")?;
+```
+### _from_ifoa_custom_ method
+
+The two tables below are using C20 projection. They are classified into different category but still using the base values from PFA92 and PMA92. They are classified to be called using a seperate method.
+
+More on custom data will be updated in the future.
+
+```Rust
+let pfa92c20 = MortData::from_ifoa_custom("PFA92C20")?;
+let pma92c20 = MortData::from_ifoa_custom("PMA92C20")?;
 ```
