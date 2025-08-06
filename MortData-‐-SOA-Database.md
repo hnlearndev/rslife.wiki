@@ -73,7 +73,7 @@ English Life Tables (ELT) Number 15 (1990-92) – Female. Basis: Age Nearest Bir
 </Table>
 </XTbML>";
 
-let el15_female = MortData::from_soa_xml_string(xml_string);
+let el15_female = MortData::from_soa_xml_string(xml_string)?;
 ```
 
 ### _from_soa_xml_file_path_str_ method
@@ -81,7 +81,7 @@ let el15_female = MortData::from_soa_xml_string(xml_string);
 Instead of using a direct XML string, XML file of the same content can be use and loaded as data source.
 
 ```Rust
-let el15_female = MortData::from_soa_xml_file_path_str("data/t1704.xml");
+let el15_female = MortData::from_soa_xml_file_path_str("data/t1704.xml")?;
 ```
 
 ### _from_soa_url_ method
@@ -90,7 +90,7 @@ let el15_female = MortData::from_soa_xml_file_path_str("data/t1704.xml");
 Right click to obtain the XML url link which has a format of https://mort.soa.org/data/t{id}.xml
 
 ```Rust
-let el15_female = MortData::from_soa_url("https://mort.soa.org/data/t1704.xml");
+let el15_female = MortData::from_soa_url("https://mort.soa.org/data/t1704.xml")?;
 ```
 
 ### _from_soa_url_id_ method
@@ -98,5 +98,13 @@ let el15_female = MortData::from_soa_url("https://mort.soa.org/data/t1704.xml");
 Similar to pure url method but only ID is given as an input. More concise and recommended as a regular practise when using the package.
 
 ```Rust
-let el15_female = MortData::from_soa_url_id(1704);
+let el15_female = MortData::from_soa_url_id(1704)?;
+```
+
+### _from_soa_custom_ method
+
+Currently implement for Standard Ultimate Table that is regularly encounter in SOA examination.
+
+```Rust
+let su = MortData::from_soa_custom("SU")?;
 ```
