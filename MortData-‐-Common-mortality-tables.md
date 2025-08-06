@@ -7,4 +7,4 @@
 | PMA92C20  | IFOA | MortData::from_ifoa_custom("PMA92C20")|
 | ELT15 Female  | SOA |MortData::from_soa_url_id(1704)|
 | ELT15 Male  | SOA |MortData::from_soa_url_id(1705)|
-| Standard Ultimate  | SOA |MortData::from_soa_custom("SU")|
+| Standard Ultimate  | SOA |MortData::from_soa_custom("SULT")|
