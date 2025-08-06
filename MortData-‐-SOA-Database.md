@@ -103,8 +103,8 @@ let el15_female = MortData::from_soa_url_id(1704)?;
 
 ### _from_soa_custom_ method
 
-Currently implement for Standard Ultimate Table that is regularly encounter in SOA examination.
+Currently implement for Standard Ultimate Life Table that is regularly encounter in SOA examinations.
 
 ```Rust
-let su = MortData::from_soa_custom("SU")?;
+let su = MortData::from_soa_custom("SULT")?;
 ```
