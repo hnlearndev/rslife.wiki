@@ -11,9 +11,9 @@ Despite a common XML schema, the data itself does vary greatly in structure and 
 
 There are certain set rules to filtered which tables under which categories and under which usage can be loaded by RSLife package. However, there is no guarantee that it will work all the time. If you find yourself in situation that a certain data table cannot be loaded using the package, either:
 
-- Email the author and request an indidual case-by-case review
+- Email the author and request an individual case-by-case review
 - Create a pull request if you can make modification
-- Refine the data by yourself and use the custom data method to load your own data. Flexibility is at your own hand. More instruction can be found (here)[].
+- Refine the data by yourself and use the custom data method to load your own data. Flexibility is at your own hand. More instruction can be found [here](https://github.com/hnlearndev/rslife/wiki/MortData-%E2%80%90-Custom-data).
 
 More information can be found on the [official website](
 https://mort.soa.org/Help.aspx)
