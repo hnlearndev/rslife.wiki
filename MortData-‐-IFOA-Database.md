@@ -58,8 +58,6 @@ IFOA XLS file has a consistent structure:
   - Duration 0, Duration 1, ..., Duration n+
 - Row 5 is where data starts
 
-![alt text](https://github.com/hnlearndev/rslife/blob/main/wiki/img/ifoa_xls_structure.png)
-
 ### Tip and trick to use custom data with __from_ifoa_xls_file_path_str_ method
 
 User can replace actual data from IFOA with their custom data and use method to setup their own mortality table.
@@ -71,6 +69,7 @@ User can replace actual data from IFOA with their custom data and use method to 
 ```Rust
 let custom_data = MortData::from_ifoa_xls_file_path_str("data/custom.xls")?;
 ```
+
 ### _from_ifoa_custom_ method
 
 The two tables below are using C20 projection. They are classified into different category but still using the base values from PFA92 and PMA92. They are classified to be called using a seperate method.
