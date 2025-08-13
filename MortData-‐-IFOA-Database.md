@@ -31,8 +31,6 @@ let am92 = MortData::from_ifoa_url_id("AM92")?;
 
 This can only be used on public available tables mentioned in [Introduction](#introduction).
 
-![alt text](https://github.com/hnlearndev/rslife/blob/main/wiki/img/ifoa_id_guide.png)
-
 ### _from_ifoa_url_ method
 
 Right click on Table ID as shown above to obtain a full url link.
