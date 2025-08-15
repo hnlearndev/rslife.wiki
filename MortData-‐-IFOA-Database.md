@@ -38,7 +38,7 @@ Right click on Table ID as shown above to obtain a full url link.
 This can be used on both subscribed and public available tables.
 
 ```Rust
-let am92 = MortData::from_ifoa_url_id("https://www.actuaries.org.uk/documents/am92-permanent-assurances-males")?;
+let am92 = MortData::from_ifoa_url("https://www.actuaries.org.uk/documents/am92-permanent-assurances-males")?;
 ```
 
 ### _from_ifoa_xls_file_path_str_ method
