@@ -21,7 +21,7 @@ Syntax
 Default start_age is 0 and omega is 150
 ```rust
 let data = MortData::from_Constant_Force_law()
-  .mu(0.08)
+  .lambda(0.08)
   .start_age(30) // Model will start at age 30 instead of 0
   .call()?;
 ```
