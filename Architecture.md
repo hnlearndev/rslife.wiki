@@ -44,10 +44,7 @@ rslife/
 │   │   ├── survivals.rs        # Survival probability and related functions
 │   │   └── ...                 # Additional actuarial logic
 │   └── ...                     # Other modules as needed
-├── data/                       # Example mortality tables and input data
-├── diagrams/                   # Actuarial function diagrams and visualizations
-├── wiki/                       # Wiki/Documentation for this crate
-├── tests/                      # Integration and unit tests
+├── tests/                      # Integration tests
 └── examples/                   # Usage examples and demos
 ```
 
